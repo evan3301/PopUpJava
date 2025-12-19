@@ -1,0 +1,26 @@
+﻿# Unity generated
+CodeBase/[Ll]ibrary/
+CodeBase/[Tt]emp/
+CodeBase/[Oo]bj/
+CodeBase/[Bb]uild*/
+CodeBase/[Ll]ogs/
+CodeBase/[Uu]ser[Ss]ettings/
+
+# Rider / IDE
+CodeBase/.idea/
+**/.vs/
+**/.vscode/
+
+# Unity auto-generated solution and project files
+CodeBase/*.sln
+CodeBase/*.csproj
+CodeBase/*.unityproj
+CodeBase/*.user
+CodeBase/*.userprefs
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
