@@ -1,0 +1,11 @@
+{
+    "asset": "63dfd68c9e0073e45a8b892bc525ca87",
+    "fileName": "019b8fc1-dcd0-7cbb-9c64-e40626ad6232_Preview.jpg",
+    "prompt": "realistic green grass with visible blades",
+    "negativePrompt": "",
+    "model": "1a149e0e-3482-46a2-be9b-de997b8829fb",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1251842816,
+    "w3CTraceId": "d0720fa9a312f1be21d60508297ee934",
+    "refinementMode": "Generation"
+}

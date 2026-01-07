@@ -1,0 +1,11 @@
+{
+    "asset": "6c5f281f0c2d34e428c59cc51cf4faf6",
+    "fileName": "019b8f9c-2ca0-708a-81a1-71f4f54c7c6a_Preview.jpg",
+    "prompt": "material for grass terrain with trees and a river",
+    "negativePrompt": "",
+    "model": "1a149e0e-3482-46a2-be9b-de997b8829fb",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1542152199,
+    "w3CTraceId": "81cb85896243f43feb540c0894a42147",
+    "refinementMode": "Generation"
+}

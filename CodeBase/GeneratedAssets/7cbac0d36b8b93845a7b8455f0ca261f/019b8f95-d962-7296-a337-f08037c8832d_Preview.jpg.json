@@ -1,0 +1,11 @@
+{
+    "asset": "7cbac0d36b8b93845a7b8455f0ca261f",
+    "fileName": "019b8f95-d962-7296-a337-f08037c8832d_Preview.jpg",
+    "prompt": "Grass with trees on the sides, with a river running through the middle",
+    "negativePrompt": "",
+    "model": "1a149e0e-3482-46a2-be9b-de997b8829fb",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 621901991,
+    "w3CTraceId": "7f608369b12d70085d9fa60b2914ad74",
+    "refinementMode": "Generation"
+}

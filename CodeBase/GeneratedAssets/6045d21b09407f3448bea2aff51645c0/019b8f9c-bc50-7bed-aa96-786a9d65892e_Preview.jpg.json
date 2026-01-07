@@ -1,0 +1,11 @@
+{
+    "asset": "6045d21b09407f3448bea2aff51645c0",
+    "fileName": "019b8f9c-bc50-7bed-aa96-786a9d65892e_Preview.jpg",
+    "prompt": "grass terrain with trees on the side and a small river running through the middle",
+    "negativePrompt": "",
+    "model": "1a149e0e-3482-46a2-be9b-de997b8829fb",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1558365799,
+    "w3CTraceId": "9c3dacdf6327edd276ea64e5933dafa0",
+    "refinementMode": "Generation"
+}
